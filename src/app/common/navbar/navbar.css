@@ -1,0 +1,57 @@
+.navbar
+{
+  background-color: #be6308; /* Burgundy */
+  color: white;
+  padding: 15px 30px;
+
+   
+}
+div{
+    cursor: pointer;
+}
+
+.navbar-brand{
+    font-weight: bold;
+    font-style:italic;
+    
+}
+.nav-item {
+    font-family: 'Playfair Display', serif; 
+    font-size: 18px; 
+    letter-spacing: 1px;
+    font-weight: bold;
+    color:rgb(8, 8, 8); 
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nav-item {
+    position: relative;
+    transition: all 0.3s ease;
+  }
+  
+  .nav-item:hover {
+    color: #ffffff; /* bright text on hover */
+    transform: scale(1.1);
+  }
+  
+  /* Stylish underline effect */
+  .nav-item::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    
+    transition: width 0.3s ease;
+    border-radius: 2px;
+  }
+  
+  .nav-item:hover::after {
+    width: 100%;
+  }
+  
+
+
+  

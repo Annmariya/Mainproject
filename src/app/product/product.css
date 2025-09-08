@@ -1,0 +1,55 @@
+:host {
+  display: block;
+  background: linear-gradient(to bottom right,rgb(250, 249, 226), #e8e5dd);
+  min-height: 100vh;
+  padding: 50px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+h1 {
+  text-align: center;
+background-color:darkgreen;
+
+  background-clip: text; 
+  color: transparent; 
+  margin: 30px;
+  font-family: 'Playfair Display', serif;
+  font-size: 64px;
+  letter-spacing: 1px;
+  font-weight: bold;
+  
+}
+
+div{
+  text-align: center;
+}
+
+
+
+app-card {
+  display: inline-block; 
+  width: 100%;
+  margin-bottom: 25px;    /* vertical gap between cards */
+  break-inside: avoid;    /* prevents cards from splitting */
+
+  background: linear-gradient(rgb(120, 67, 3));
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+app-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+img, .card-img-top {
+  width: 80%;
+  height: 180px;
+  object-fit: contain;
+  /* display: block; */
+  margin: 0 auto 12px;
+}
+
+

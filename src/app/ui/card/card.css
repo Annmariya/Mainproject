@@ -1,0 +1,41 @@
+.card {
+    width: 10rem;           
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+  }
+  
+  .card:hover {
+    transform: scale(1.03);
+  }
+  
+
+  .card-info {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    margin: 10px 0;
+  }
+  
+  .card-info p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #444;
+  }
+  
+
+  .desc {
+    font-size: 0.7rem;
+    color: #604141;
+    margin: 8px 0 13px;
+    line-height: 1.4;
+   
+  }
+  .card-img-top {
+    width: 315px;
+    height: 290px;
+    object-fit: contain;
+    border-radius: 12px;
+    background:white;
+  }
+ 
